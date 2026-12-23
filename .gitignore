@@ -1,0 +1,13 @@
+.env
+.env.local
+storage/*.sqlite
+storage/*.sqlite-*
+storage/logs/
+vendor/
+node_modules/
+dist/
+.idea/
+.vscode/
+*.zip
+Thumbs.db
+.DS_Store

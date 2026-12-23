@@ -1,0 +1,6 @@
+{
+  "name": "POS EDU",
+  "description": "Web POS simulation for F&B and hospitality vocational training (bilingual VI/EN) with table floorplan, ordering, payments, receipts, Z/X shift reports, inventory, CRM, and role-based access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

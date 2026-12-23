@@ -1,0 +1,18 @@
+{
+  "name": "POSEDU — Trường Cao đẳng An Giang",
+  "short_name": "POSEDU",
+  "description": "Nền tảng quản lý và hỗ trợ đào tạo nghiệp vụ F&B – Khách sạn, Trường Cao đẳng An Giang.",
+  "lang": "vi",
+  "dir": "ltr",
+  "start_url": "/dashboard",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#0A84FF",
+  "icons": [
+    { "src": "img/brand/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "img/brand/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "img/brand/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
